@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Doco Translate</title>
+    <style>
+        :root {
+            --bg-primary: #fafafa;
+            --bg-secondary: #ffffff;
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a4a68;
+            --accent: #007AFF;
+            --border: #e5e7eb;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-primary: #0f0f1a;
+                --bg-secondary: #1a1a2e;
+                --text-primary: #f8fafc;
+                --text-secondary: #94a3b8;
+                --accent: #0A84FF;
+                --border: #2d2d44;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, var(--accent), #34AADC);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+            padding-left: 16px;
+            border-left: 3px solid var(--accent);
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+        }
+
+        ul, ol {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            color: var(--text-secondary);
+        }
+
+        .section {
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 24px;
+            border: 1px solid var(--border);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            padding-left: 0;
+            border-left: none;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, rgba(0, 122, 255, 0.1), rgba(52, 170, 220, 0.1));
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent);
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+            color: var(--text-primary);
+        }
+
+        .email-box {
+            background: var(--bg-secondary);
+            border: 2px solid var(--accent);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .email-box .label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+
+        .email-box .email {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .email-box a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .email-box a:hover {
+            text-decoration: underline;
+        }
+
+        .tip {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 16px;
+            background: rgba(0, 122, 255, 0.05);
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+
+        .tip-icon {
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .tip-text {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .footer-links {
+            margin-bottom: 16px;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Contact Us</h1>
+            <p class="subtitle">We'd love to hear from you</p>
+        </header>
+
+        <div class="highlight">
+            <p><strong>Have a question, issue, or suggestion?</strong> Please send us an email and we'll get back to you as soon as possible.</p>
+        </div>
+
+        <div class="email-box">
+            <p class="label">Send your message to</p>
+            <p class="email"><a href="mailto:docotranslate@gmail.com">docotranslate@gmail.com</a></p>
+        </div>
+
+        <div class="section">
+            <h2>How to Report an Issue</h2>
+            <p>To help us understand and resolve your issue quickly, please include the following information in your email:</p>
+            <ol>
+                <li>
+                    <strong>Describe the issue in detail</strong><br>
+                    Include specific steps to reproduce the problem. Screenshots or screen recordings are highly appreciated.
+                </li>
+                <li>
+                    <strong>System information</strong><br>
+                    Please provide the current version of Doco Translate, your macOS version, and your Mac model.
+                </li>
+                <li>
+                    <strong>Solutions you've tried</strong><br>
+                    Let us know what troubleshooting steps you've already attempted.
+                </li>
+            </ol>
+            <div class="tip">
+                <span class="tip-icon">💡</span>
+                <span class="tip-text">The more details you provide, the faster we can help you resolve the issue.</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>How to Submit a Suggestion</h2>
+            <p>We welcome your ideas to make Doco Translate better! When submitting a suggestion, please:</p>
+            <ol>
+                <li>
+                    <strong>Describe your idea clearly</strong><br>
+                    Explain what feature you'd like to see and how it would help your workflow.
+                </li>
+            </ol>
+            <div class="tip">
+                <span class="tip-icon">✨</span>
+                <span class="tip-text">For suggestions, you don't need to include system information or troubleshooting steps.</span>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <p>&copy; 2026 Doco Translate. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
